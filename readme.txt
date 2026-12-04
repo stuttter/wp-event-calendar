@@ -4,7 +4,7 @@ Tags: event, calendar, session, appointment, month
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 7.2
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9Q4F4EL5YJ62J
@@ -79,6 +79,13 @@ No. All of WordPress's core database tables remain untouched.
 http://github.com/stuttter/wp-event-calendar/
 
 == Changelog ==
+
+= [1.2.0] - 2026-12-04 =
+* Render recurring event sequences and preserve non-repeating events while sorting.
+* Respect the site start-of-week setting.
+* Localize event date and time controls.
+* Preserve third-party event sorting.
+* Declare compatibility with WordPress 7.2.
 
 = [1.1.0] - 2016-12-09 =
 * Improved editor metabox experience
