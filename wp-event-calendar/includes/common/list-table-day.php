@@ -183,7 +183,7 @@ class WP_Event_Calendar_Day_Table extends WP_Event_Calendar_List_Table {
 			'labels' => array(
 				'next_small' => esc_html__( 'Tomorrow',      'wp-event-calendar' ),
 				'next_large' => esc_html__( 'Next Week',     'wp-event-calendar' ),
-				'prev_small' => esc_html__( 'Yerterday',     'wp-event-calendar' ),
+				'prev_small' => esc_html__( 'Yesterday',     'wp-event-calendar' ),
 				'prev_large' => esc_html__( 'Previous Week', 'wp-event-calendar' )
 			)
 		) );
