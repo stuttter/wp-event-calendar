@@ -27,6 +27,8 @@ class WPEventCalendarWeekBoundaryTest extends TestCase {
 				$this->assertArrayHasKey( $cell, $table->all_day_items );
 				$this->assertArrayHasKey( $post->ID, $table->all_day_items[ $cell ] );
 			}
+
+			$this->assertSame( $week['cells'], array_keys( $table->all_day_items ) );
 		}
 	}
 }
